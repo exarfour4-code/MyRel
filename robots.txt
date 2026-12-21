@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nSitemap: https://exarfour4-code.github.io/MyRel/sitemap.xml\n
